@@ -412,6 +412,10 @@
     }
   },
   "packages": {
+    "skim": {
+      "summary": "Luddig sökning i terminalen för snabb interaktiv filtrering och val.",
+      "why": "Ger tangentbordsstyrda val i skalkommandon och skript på system som stöds."
+    },
     "git": {
       "summary": "Distribuerad versionshantering som används för att klona, uppdatera och hantera dotfiles-arkiven.",
       "why": "Central bootstrap-beroende och källkodslager för varje hanterad maskin."
