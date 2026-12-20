@@ -1,6 +1,17 @@
 {
   "version": 1,
   "packages": {
+    "skim": {
+      "title": "Skim",
+      "summary": "Terminal fuzzy finder for fast interactive filtering and selection.",
+      "why": "Provides keyboard-driven selection for shell commands and scripts on supported systems.",
+      "homepage": "https://github.com/lotabout/skim",
+      "alternatives": [
+        "fzf",
+        "peco",
+        "fzy"
+      ]
+    },
     "git": {
       "title": "Git",
       "summary": "Distributed version control used to clone, update, and manage the dotfiles repositories.",

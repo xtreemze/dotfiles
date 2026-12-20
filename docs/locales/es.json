@@ -412,6 +412,10 @@
     }
   },
   "packages": {
+    "skim": {
+      "summary": "Buscador difuso para filtrar y seleccionar elementos de forma interactiva en la terminal.",
+      "why": "Permite seleccionar opciones mediante el teclado en comandos y scripts de los sistemas compatibles."
+    },
     "git": {
       "summary": "Control de versiones distribuido usado para clonar, actualizar y gestionar los repositorios de dotfiles.",
       "why": "Dependencia central de arranque y capa de control de código para todas las máquinas gestionadas."
